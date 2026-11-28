@@ -108,6 +108,7 @@ LeetCode/
 | [0090-subsets-ii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ayan212205/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0980-unique-paths-iii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0980-unique-paths-iii) |
 | [1672-richest-customer-wealth](https://github.com/Ayan212205/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Ayan212205/leetcode-solutions/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ayan212205/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -117,6 +118,7 @@ LeetCode/
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Ayan212205/leetcode-solutions/tree/master/0079-word-search) |
+| [0980-unique-paths-iii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0980-unique-paths-iii) |
 | [1672-richest-customer-wealth](https://github.com/Ayan212205/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 ## Linked List
 |  |
@@ -182,11 +184,13 @@ LeetCode/
 | [0078-subsets](https://github.com/Ayan212205/leetcode-solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Ayan212205/leetcode-solutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0090-subsets-ii) |
+| [0980-unique-paths-iii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0980-unique-paths-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Ayan212205/leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0090-subsets-ii) |
+| [0980-unique-paths-iii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0980-unique-paths-iii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -235,4 +239,8 @@ LeetCode/
 |  |
 | ------- |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Ayan212205/leetcode-solutions/tree/master/2171-removing-minimum-number-of-magic-beans) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
