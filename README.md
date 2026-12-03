@@ -80,6 +80,7 @@ LeetCode/
 | [0020-valid-parentheses](https://github.com/Ayan212205/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Ayan212205/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/Ayan212205/leetcode-solutions/tree/master/0079-word-search) |
+| [0131-palindrome-partitioning](https://github.com/Ayan212205/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0168-excel-sheet-column-title](https://github.com/Ayan212205/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Ayan212205/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Ayan212205/leetcode-solutions/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -184,6 +185,7 @@ LeetCode/
 | [0078-subsets](https://github.com/Ayan212205/leetcode-solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Ayan212205/leetcode-solutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/Ayan212205/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0980-unique-paths-iii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0980-unique-paths-iii) |
 ## Bit Manipulation
 |  |
@@ -202,6 +204,7 @@ LeetCode/
 | [0022-generate-parentheses](https://github.com/Ayan212205/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0055-jump-game](https://github.com/Ayan212205/leetcode-solutions/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Ayan212205/leetcode-solutions/tree/master/0062-unique-paths) |
+| [0131-palindrome-partitioning](https://github.com/Ayan212205/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 ## Number Theory
 |  |
 | ------- |
