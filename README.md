@@ -73,6 +73,7 @@ LeetCode/
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ayan212205/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3894-traffic-signal-color](https://github.com/Ayan212205/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Ayan212205/leetcode-solutions/tree/master/3895-count-digit-appearances) |
+| [3945-digit-frequency-score](https://github.com/Ayan212205/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## String
 |  |
 | ------- |
@@ -100,6 +101,7 @@ LeetCode/
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ayan212205/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Ayan212205/leetcode-solutions/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3945-digit-frequency-score](https://github.com/Ayan212205/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## Array
 |  |
 | ------- |
