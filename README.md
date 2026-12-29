@@ -66,6 +66,7 @@ LeetCode/
 | [0263-ugly-number](https://github.com/Ayan212205/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ayan212205/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1512-number-of-good-pairs](https://github.com/Ayan212205/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/Ayan212205/leetcode-solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2413-smallest-even-multiple](https://github.com/Ayan212205/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Ayan212205/leetcode-solutions/tree/master/2427-number-of-common-factors) |
@@ -101,6 +102,7 @@ LeetCode/
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ayan212205/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1512-number-of-good-pairs](https://github.com/Ayan212205/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Ayan212205/leetcode-solutions/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3945-digit-frequency-score](https://github.com/Ayan212205/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## Array
@@ -116,6 +118,7 @@ LeetCode/
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ayan212205/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0980-unique-paths-iii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0980-unique-paths-iii) |
+| [1512-number-of-good-pairs](https://github.com/Ayan212205/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Ayan212205/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Ayan212205/leetcode-solutions/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ayan212205/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -255,4 +258,8 @@ LeetCode/
 |  |
 | ------- |
 | [0980-unique-paths-iii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0980-unique-paths-iii) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Ayan212205/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
