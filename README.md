@@ -103,6 +103,7 @@ LeetCode/
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ayan212205/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1512-number-of-good-pairs](https://github.com/Ayan212205/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
+| [3668-restore-finishing-order](https://github.com/Ayan212205/leetcode-solutions/tree/master/3668-restore-finishing-order) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Ayan212205/leetcode-solutions/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3945-digit-frequency-score](https://github.com/Ayan212205/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## Array
@@ -122,6 +123,7 @@ LeetCode/
 | [1672-richest-customer-wealth](https://github.com/Ayan212205/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Ayan212205/leetcode-solutions/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ayan212205/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3668-restore-finishing-order](https://github.com/Ayan212205/leetcode-solutions/tree/master/3668-restore-finishing-order) |
 | [3701-compute-alternating-sum](https://github.com/Ayan212205/leetcode-solutions/tree/master/3701-compute-alternating-sum) |
 | [3895-count-digit-appearances](https://github.com/Ayan212205/leetcode-solutions/tree/master/3895-count-digit-appearances) |
 | [3925-concatenate-array-with-reverse](https://github.com/Ayan212205/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
