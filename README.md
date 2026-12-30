@@ -68,6 +68,7 @@ LeetCode/
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ayan212205/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1512-number-of-good-pairs](https://github.com/Ayan212205/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/Ayan212205/leetcode-solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
+| [2235-add-two-integers](https://github.com/Ayan212205/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Ayan212205/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Ayan212205/leetcode-solutions/tree/master/2427-number-of-common-factors) |
 | [3360-stone-removal-game](https://github.com/Ayan212205/leetcode-solutions/tree/master/3360-stone-removal-game) |
