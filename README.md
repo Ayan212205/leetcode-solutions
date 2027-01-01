@@ -265,4 +265,12 @@ LeetCode/
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Ayan212205/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ayan212205/leetcode-solutions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ayan212205/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
